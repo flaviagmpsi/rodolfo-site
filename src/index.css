@@ -64,7 +64,7 @@ body {
 
 .section-label {
   font-family: var(--font-cormorant-sc);
-  font-size: 0.875rem;
+  font-size: 1.125rem;
   font-weight: 400;
   letter-spacing: 0.2em;
   color: var(--color-beaver);

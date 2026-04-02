@@ -46,20 +46,6 @@ export default function Problem() {
         </FadeIn>
 
         <FadeIn delay={0.4}>
-          <div className="text-center my-16">
-            <p className="font-playfair text-6xl sm:text-7xl md:text-8xl font-bold text-indigo leading-none">
-              +40 anos
-            </p>
-            <p className="font-jost text-beaver text-sm mt-3 max-w-md mx-auto">
-              sem aumento significativo na eficácia global da psicoterapia
-            </p>
-            <p className="font-jost text-beaver/60 text-xs mt-2">
-              Prochaska, 1999; Wampold & Imel, 2015
-            </p>
-          </div>
-        </FadeIn>
-
-        <FadeIn delay={0.5}>
           <p className="font-cormorant font-light italic text-2xl sm:text-3xl text-center text-dark leading-relaxed max-w-2xl mx-auto">
             "Foi por isso que eu construí um modelo de treinamento diferente.
             Baseado não em mais teoria, mas em prática com método."

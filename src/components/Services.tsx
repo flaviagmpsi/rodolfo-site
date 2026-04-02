@@ -2,18 +2,21 @@ import FadeIn from "./FadeIn";
 
 const services = [
   {
+    number: "01",
     title: "Supervisão Clínica com Prática Deliberada",
     description:
       "Você envia gravações ou relatos de sessões reais. Eu observo, analiso e devolvo feedback específico sobre o que você faz — não sobre o que você sabe. Treino direto de habilidades clínicas com base em evidências.",
     cta: "Agendar conversa sobre supervisão",
   },
   {
+    number: "02",
     title: "Treinamento em Comunicação e Oratória",
     description:
       "Trabalho prático sobre voz, corpo, presença e estrutura narrativa. Para psicólogos, professores e comunicadores que querem falar com mais impacto — não apenas 'saber sobre' comunicação.",
     cta: "Agendar conversa sobre comunicação",
   },
   {
+    number: "03",
     title: "Consultoria para Instituições e Formadores",
     description:
       "Para coordenadores e instituições que querem integrar Prática Deliberada nos seus programas de formação clínica. Redesenho de currículo, supervisão e avaliação de competências.",
@@ -38,8 +41,11 @@ export default function Services() {
         <div className="grid md:grid-cols-3 gap-8 mb-12">
           {services.map((service, i) => (
             <FadeIn key={service.title} delay={0.2 + i * 0.12}>
-              <div className="bg-white rounded-sm border-t-[3px] border-moonstone p-8 hover:shadow-md transition-shadow h-full flex flex-col">
-                <h3 className="font-cormorant text-xl text-indigo mb-4 font-semibold">
+              <div className="bg-white rounded-sm border-t-4 border-moonstone p-8 hover:shadow-lg transition-shadow h-full flex flex-col">
+                <span className="font-playfair text-4xl font-bold text-moonstone/30 mb-3">
+                  {service.number}
+                </span>
+                <h3 className="font-cormorant text-[1.35rem] text-indigo mb-4 font-semibold leading-snug">
                   {service.title}
                 </h3>
                 <p className="text-dark/70 text-sm leading-relaxed flex-1">

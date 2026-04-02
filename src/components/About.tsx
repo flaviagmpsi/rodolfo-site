@@ -5,7 +5,7 @@ export default function About() {
     <section id="sobre" className="bg-beau-blue py-24 md:py-32">
       <div className="max-w-5xl mx-auto px-6">
         <FadeIn>
-          <p className="section-label mb-6">Quem é Rodolfo</p>
+          <p className="section-label mb-6">Quem sou eu</p>
         </FadeIn>
 
         <div className="grid md:grid-cols-[1fr_1.5fr] gap-12 items-start">

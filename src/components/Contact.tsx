@@ -4,8 +4,15 @@ export default function Contact() {
   const year = new Date().getFullYear();
 
   return (
-    <section id="contato" className="bg-indigo py-24 md:py-32">
-      <div className="max-w-3xl mx-auto px-6 text-center">
+    <section
+      id="contato"
+      className="grain-overlay relative py-24 md:py-32"
+      style={{
+        background:
+          "radial-gradient(ellipse at 20% 80%, #685045 0%, transparent 50%), radial-gradient(ellipse at 80% 20%, #74B9C7 0%, transparent 40%), radial-gradient(ellipse at 50% 50%, #174C53 0%, #101C1E 100%)",
+      }}
+    >
+      <div className="relative z-10 max-w-3xl mx-auto px-6 text-center">
         <FadeIn>
           <h2 className="font-playfair text-3xl sm:text-4xl md:text-5xl text-white leading-snug mb-6">
             Vamos conversar sobre o seu treinamento?
@@ -21,7 +28,7 @@ export default function Contact() {
 
         <FadeIn delay={0.2}>
           <a
-            href="https://wa.me/5500000000000"
+            href="https://wa.me/5581984324611"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block px-10 py-4 bg-moonstone text-indigo font-medium text-sm tracking-wider uppercase hover:bg-beau-blue transition-colors rounded-sm"
@@ -32,7 +39,7 @@ export default function Contact() {
       </div>
 
       {/* Footer */}
-      <footer className="max-w-5xl mx-auto px-6 mt-24 pt-8 border-t border-moonstone/20">
+      <footer className="relative z-10 max-w-5xl mx-auto px-6 mt-24 pt-8 border-t border-moonstone/20">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-beau-blue/50 text-xs">
           <p>
             &copy; {year} Rodolfo Oliveira. Todos os direitos reservados.

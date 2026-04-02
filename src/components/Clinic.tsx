@@ -16,7 +16,7 @@ export default function Clinic() {
 
         <FadeIn delay={0.15}>
           <p className="font-cormorant text-lg text-beaver italic mb-12">
-            Como Rodolfo pensa a supervisão clínica que oferece
+            A visão por trás da supervisão clínica oferecida
           </p>
         </FadeIn>
 

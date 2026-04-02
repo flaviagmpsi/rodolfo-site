@@ -13,7 +13,7 @@ export default function Hero() {
       }}
     >
       <div className="relative z-10 max-w-4xl mx-auto px-6 py-32 text-center">
-        <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-white mb-8">
+        <h1 className="font-playfair text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight text-white mb-8">
           {words.map((word, i) => (
             <m.span
               key={i}

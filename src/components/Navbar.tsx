@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 const links = [
   { label: "Treinamentos", href: "#servicos" },
-  { label: "Rodolfo", href: "#sobre" },
+  { label: "Quem sou eu", href: "#sobre" },
   { label: "Por que treinar?", href: "#por-que" },
   { label: "Método", href: "#metodo" },
   { label: "Clínica", href: "#clinica" },
