@@ -5,7 +5,7 @@ export default function Clinic() {
     <section id="clinica" className="bg-off-white py-24 md:py-32">
       <div className="max-w-3xl mx-auto px-6">
         <FadeIn>
-          <p className="section-label mb-6">Clínica</p>
+          <p className="section-label mb-6">Visão Clínica</p>
         </FadeIn>
 
         <FadeIn delay={0.1}>
@@ -16,7 +16,7 @@ export default function Clinic() {
 
         <FadeIn delay={0.15}>
           <p className="font-cormorant text-lg text-beaver italic mb-12">
-            Uma posição deliberadamente não dogmática na clínica
+            Como Rodolfo pensa a supervisão clínica que oferece
           </p>
         </FadeIn>
 
@@ -32,7 +32,9 @@ export default function Clinic() {
             <p>
               Isso não significa ecletismo ingênuo. Significa reconhecer que a
               rigidez técnica é, muitas vezes, uma forma de conforto intelectual
-              para o terapeuta — não necessariamente o que o caso exige.
+              para o terapeuta — não necessariamente o que o caso exige. Na
+              supervisão, isso significa que você não precisa "ser" de nenhuma
+              abordagem para trabalhar comigo.
             </p>
           </div>
         </FadeIn>

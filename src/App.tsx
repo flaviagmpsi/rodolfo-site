@@ -15,12 +15,12 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <Services />
+        <About />
         <Problem />
         <Approach />
         <Clinic />
         <Communication />
-        <Services />
-        <About />
         <Contact />
       </main>
     </LazyMotion>

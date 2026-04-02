@@ -17,27 +17,26 @@ const cards = [
 
 export default function Approach() {
   return (
-    <section id="abordagem" className="bg-beau-blue py-24 md:py-32">
+    <section id="metodo" className="bg-beau-blue py-24 md:py-32">
       <div className="max-w-5xl mx-auto px-6">
         <FadeIn>
-          <p className="section-label mb-6">A Abordagem</p>
+          <p className="section-label mb-6">O Método</p>
         </FadeIn>
 
         <FadeIn delay={0.1}>
           <h2 className="font-playfair text-3xl sm:text-4xl md:text-[2.75rem] leading-snug text-dark mb-6 max-w-3xl">
-            Excelência clínica não é um acidente. É uma habilidade construída.
+            Como funciona a Prática Deliberada — e por que ela muda resultados
           </h2>
         </FadeIn>
 
         <FadeIn delay={0.15}>
           <p className="text-dark/80 text-base leading-relaxed mb-16 max-w-2xl">
             A Prática Deliberada é o modelo de desenvolvimento de expertise mais
-            robusto que a ciência já produziu. Originalmente estudada em domínios
-            como música, xadrez e esportes, ela vem sendo aplicada à
-            psicoterapia com resultados consistentes: terapeutas que treinam
-            deliberadamente melhoram seus resultados clínicos ao longo do tempo.
-            Os que não treinam, não melhoram — independentemente dos anos de
-            experiência.
+            robusto que a ciência já produziu. Originalmente estudada em música,
+            xadrez e esportes, ela vem sendo aplicada à psicoterapia com
+            resultados consistentes: terapeutas que treinam deliberadamente
+            melhoram. Os que não treinam — independentemente dos anos de
+            experiência — não melhoram.
           </p>
         </FadeIn>
 

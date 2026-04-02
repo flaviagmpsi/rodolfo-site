@@ -2,19 +2,22 @@ import FadeIn from "./FadeIn";
 
 const services = [
   {
-    title: "Supervisão Clínica com foco em habilidades",
+    title: "Supervisão Clínica com Prática Deliberada",
     description:
-      "Observação sistemática da sua prática com feedback específico e orientado por evidências. Não é supervisão teórica — é treino direto sobre o que você faz na sessão.",
+      "Você envia gravações ou relatos de sessões reais. Eu observo, analiso e devolvo feedback específico sobre o que você faz — não sobre o que você sabe. Treino direto de habilidades clínicas com base em evidências.",
+    cta: "Agendar conversa sobre supervisão",
   },
   {
     title: "Treinamento em Comunicação e Oratória",
     description:
-      "Desenvolvimento deliberado de habilidades expressivas para psicólogos, professores e comunicadores. Trabalho prático sobre voz, corpo, presença e estrutura narrativa.",
+      "Trabalho prático sobre voz, corpo, presença e estrutura narrativa. Para psicólogos, professores e comunicadores que querem falar com mais impacto — não apenas 'saber sobre' comunicação.",
+    cta: "Agendar conversa sobre comunicação",
   },
   {
-    title: "Consultoria para formadores",
+    title: "Consultoria para Instituições e Formadores",
     description:
-      "Para instituições e coordenadores que desejam repensar o modelo de formação clínica. Como integrar Prática Deliberada no currículo e na supervisão acadêmica.",
+      "Para coordenadores e instituições que querem integrar Prática Deliberada nos seus programas de formação clínica. Redesenho de currículo, supervisão e avaliação de competências.",
+    cta: "Agendar conversa sobre consultoria",
   },
 ];
 
@@ -23,13 +26,12 @@ export default function Services() {
     <section id="servicos" className="bg-off-white py-24 md:py-32">
       <div className="max-w-5xl mx-auto px-6">
         <FadeIn>
-          <p className="section-label mb-6">O que ofereço</p>
+          <p className="section-label mb-6">Treinamentos</p>
         </FadeIn>
 
         <FadeIn delay={0.1}>
           <h2 className="font-playfair text-3xl sm:text-4xl md:text-[2.5rem] leading-snug text-dark mb-16 max-w-3xl">
-            Treinamento orientado por evidências. Feedback real. Prática com
-            intencionalidade.
+            Três formas de trabalhar comigo
           </h2>
         </FadeIn>
 
@@ -47,12 +49,19 @@ export default function Services() {
                   href="#contato"
                   className="inline-block mt-6 text-sm font-medium text-indigo hover:text-moonstone transition-colors tracking-wide"
                 >
-                  Quero saber mais &rarr;
+                  {service.cta} &rarr;
                 </a>
               </div>
             </FadeIn>
           ))}
         </div>
+
+        <FadeIn delay={0.6}>
+          <p className="text-center text-dark/60 text-sm max-w-lg mx-auto">
+            Todos os treinamentos são individuais ou em pequenos grupos, com
+            formato adaptado à sua necessidade.
+          </p>
+        </FadeIn>
       </div>
     </section>
   );

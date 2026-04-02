@@ -2,16 +2,16 @@ import FadeIn from "./FadeIn";
 
 export default function Problem() {
   return (
-    <section id="problema" className="bg-off-white py-24 md:py-32">
+    <section id="por-que" className="bg-off-white py-24 md:py-32">
       <div className="max-w-3xl mx-auto px-6">
         <FadeIn>
-          <p className="section-label mb-6">O Problema</p>
+          <p className="section-label mb-6">Por que isso importa</p>
         </FadeIn>
 
         <FadeIn delay={0.1}>
           <h2 className="font-playfair text-3xl sm:text-4xl md:text-[2.75rem] leading-snug text-dark mb-12">
-            Formamos psicólogos como se psicoterapia fosse conhecimento. Ela é,
-            fundamentalmente, uma <em className="text-indigo">habilidade</em>.
+            A maioria dos psicólogos nunca foi treinada para fazer psicoterapia.
+            Só para <em className="text-indigo">falar sobre ela</em>.
           </h2>
         </FadeIn>
 
@@ -31,17 +31,16 @@ export default function Problem() {
         <FadeIn delay={0.3}>
           <div className="space-y-5 text-dark/80 text-base leading-relaxed mb-12">
             <p>
-              A formação em psicologia clínica é, em grande medida, construída
-              sobre a premissa de que conhecer teorias é equivalente a saber
-              praticá-las. Os cursos dedicam a maior parte do tempo a disciplinas
-              teóricas, enquanto a prática clínica permanece periférica — um
-              estágio tardio, breve e frequentemente mal supervisionado.
+              Os cursos de psicologia dedicam a maior parte do tempo a
+              disciplinas teóricas. A prática clínica fica para o final — um
+              estágio breve e frequentemente mal supervisionado. O resultado:
+              profissionais que sabem falar sobre psicoterapia, mas não foram
+              treinados para fazê-la.
             </p>
             <p>
-              O resultado é previsível: profissionais que sabem falar sobre
-              psicoterapia, mas que não foram treinados para fazê-la. E décadas
-              de pesquisa mostram que esse modelo não produziu melhora
-              significativa nos resultados clínicos.
+              E não é só impressão. Mais de quatro décadas de pesquisa mostram
+              que esse modelo não produziu melhora significativa nos resultados
+              clínicos. Experiência, por si só, não gera expertise.
             </p>
           </div>
         </FadeIn>
@@ -62,8 +61,8 @@ export default function Problem() {
 
         <FadeIn delay={0.5}>
           <p className="font-cormorant font-light italic text-2xl sm:text-3xl text-center text-dark leading-relaxed max-w-2xl mx-auto">
-            "Psicólogos passam anos falando sobre terapia. Raramente aprendem a
-            fazer terapia."
+            "Foi por isso que eu construí um modelo de treinamento diferente.
+            Baseado não em mais teoria, mas em prática com método."
           </p>
         </FadeIn>
       </div>

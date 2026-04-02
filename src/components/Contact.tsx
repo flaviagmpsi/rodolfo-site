@@ -8,14 +8,14 @@ export default function Contact() {
       <div className="max-w-3xl mx-auto px-6 text-center">
         <FadeIn>
           <h2 className="font-playfair text-3xl sm:text-4xl md:text-5xl text-white leading-snug mb-6">
-            Pronto para mudar a pergunta central da sua formação?
+            Vamos conversar sobre o seu treinamento?
           </h2>
         </FadeIn>
 
         <FadeIn delay={0.1}>
           <p className="font-cormorant font-light italic text-beau-blue/80 text-xl sm:text-2xl mb-12 max-w-xl mx-auto">
-            Em vez de "qual é a sua abordagem?", comece a perguntar: como você
-            treina a sua prática?
+            Me conte onde você está na sua trajetória profissional e como posso
+            ajudar. A primeira conversa é sem compromisso.
           </p>
         </FadeIn>
 
@@ -26,7 +26,7 @@ export default function Contact() {
             rel="noopener noreferrer"
             className="inline-block px-10 py-4 bg-moonstone text-indigo font-medium text-sm tracking-wider uppercase hover:bg-beau-blue transition-colors rounded-sm"
           >
-            Falar com Rodolfo
+            Agendar conversa pelo WhatsApp
           </a>
         </FadeIn>
       </div>

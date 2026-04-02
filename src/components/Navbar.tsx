@@ -1,12 +1,12 @@
 import { useState, useEffect } from "react";
 
 const links = [
-  { label: "Problema", href: "#problema" },
-  { label: "Abordagem", href: "#abordagem" },
+  { label: "Treinamentos", href: "#servicos" },
+  { label: "Rodolfo", href: "#sobre" },
+  { label: "Por que treinar?", href: "#por-que" },
+  { label: "Método", href: "#metodo" },
   { label: "Clínica", href: "#clinica" },
   { label: "Comunicação", href: "#comunicacao" },
-  { label: "Serviços", href: "#servicos" },
-  { label: "Sobre", href: "#sobre" },
 ];
 
 export default function Navbar() {

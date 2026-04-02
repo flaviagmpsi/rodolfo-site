@@ -13,23 +13,21 @@ export default function Communication() {
     <section id="comunicacao" className="bg-indigo py-24 md:py-32">
       <div className="max-w-3xl mx-auto px-6">
         <FadeIn>
-          <p className="section-label !text-moonstone/70 mb-6">Comunicação</p>
+          <p className="section-label !text-moonstone/70 mb-6">Treinamento em Comunicação</p>
         </FadeIn>
 
         <FadeIn delay={0.1}>
           <h2 className="font-playfair text-3xl sm:text-4xl md:text-[2.5rem] leading-snug text-white mb-8 max-w-2xl">
-            Se a psicoterapia é uma forma sofisticada de comunicação, os mesmos
-            princípios se aplicam.
+            Comunicação eficaz não é dom. É habilidade treinável.
           </h2>
         </FadeIn>
 
         <FadeIn delay={0.15}>
           <p className="text-beau-blue/80 text-base leading-relaxed mb-14 max-w-2xl">
-            A comunicação eficaz — em uma sessão clínica, em uma palestra, em uma
-            aula — não é dom. É habilidade. E como toda habilidade, pode ser
-            decomposta, observada e treinada com intencionalidade. Os princípios
-            da Prática Deliberada se aplicam tanto à condução de um atendimento
-            clínico quanto ao domínio de uma apresentação em público.
+            Seja em uma sessão clínica, uma palestra ou uma aula — a comunicação
+            de impacto pode ser decomposta em componentes específicos e treinada
+            com intencionalidade. Os mesmos princípios da Prática Deliberada que
+            melhoram terapeutas melhoram comunicadores.
           </p>
         </FadeIn>
 
@@ -46,8 +44,8 @@ export default function Communication() {
 
         <FadeIn delay={0.6}>
           <blockquote className="pull-quote-light max-w-2xl">
-            "Compreender como a comunicação funciona não significa saber se
-            comunicar bem. A diferença entre saber e saber fazer é enorme."
+            "Você pode saber tudo sobre comunicação e ainda assim comunicar mal.
+            O treinamento é sobre o fazer, não sobre o saber."
           </blockquote>
         </FadeIn>
       </div>
